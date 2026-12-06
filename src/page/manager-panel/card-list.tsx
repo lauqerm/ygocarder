@@ -253,6 +253,10 @@ export const ManagerCardList = ({
                                 value: 'with-id',
                                 label: language['manager.batch.batch-download.export-option.with-id.label'],
                             },
+                            {
+                                value: 'with-password',
+                                label: language['manager.batch.batch-download.export-option.with-password.label'],
+                            },
                         ].map(({ value, label }) => {
                             return <StyledMenuItem
                                 key={value}

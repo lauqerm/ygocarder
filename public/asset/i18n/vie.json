@@ -457,6 +457,7 @@
         "manager.batch.batch-download.cancel-all.label": "Hủy",
         "manager.batch.batch-download.clear.label": "Xóa",
         "manager.batch.batch-download.export-option.with-id.label": "Set ID + Tên",
+        "manager.batch.batch-download.export-option.with-password.label": "Mã thẻ",
         "manager.batch.batch-download.export-option.with-name.label": "Tên",
         "manager.batch.batch-download.export-scheme.label": "Cách đặt tên",
         "manager.batch.batch-download.label": "Tải xuống tất cả",

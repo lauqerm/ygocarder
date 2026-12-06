@@ -224,7 +224,9 @@ export const useCardExport = ({
                                     addToCurrentBatch(
                                         exportScheme === 'with-name'
                                             ? `${normalizedName}.png`
-                                            : `${normalizedCard.setId} - ${normalizedName}.png`,
+                                            : exportScheme === 'with-id'
+                                                ? `${normalizedCard.setId} - ${normalizedName}.png`
+                                                : `${normalizedCard.password}.png`,
                                         normalizedCard.id,
                                     );
                                 }, 200);

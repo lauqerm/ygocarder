@@ -44,8 +44,18 @@ const Quote = ({
     </StyledQuoteContainer>;
 };
 
-const currentReminder = '23/11/2026';
+const currentReminder = '06/12/2026';
 const feedbackList: Feedback[] = [
+    {
+        author: 'RedSupernovaDragon at Dec 03, 2026',
+        question: 'Any progress on the card compression issue so far? It still does look a bit off to me when typing specific long card names.',
+        answer: 'Not yet, sorry. I\'m pretty busy at the time and can only afford to revisit the app once a week, so no real progress for this yet.'
+    },
+    {
+        author: 'xMiraiMeteor at Dec 02, 2026',
+        question: 'For the Scheme, is it possible to add an option for Passwords as well? Could save my time (I\'m just lazy renaming them).',
+        answer: 'It\'s done, now you can export the card list by passwords.'
+    },
     {
         author: 'RedSupernovaDragon at Nov 23, 2026',
         question: 'A button in the Manager to quickly delete cards would be helpful, since I plan to create and download them en masse, for example, Dark Magician and Blue-Eyes 30+ variations.',
