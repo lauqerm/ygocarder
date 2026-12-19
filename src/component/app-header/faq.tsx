@@ -44,8 +44,23 @@ const Quote = ({
     </StyledQuoteContainer>;
 };
 
-const currentReminder = '06/12/2026';
+const currentReminder = '19/12/2026';
 const feedbackList: Feedback[] = [
+    {
+        author: 'Long at Dec 16, 2026',
+        question: 'In the future, could you provide HD card backs for us to use? Thanks.',
+        answer: 'I certainly can search for high-quality card backs, but the app only renders cards from the front, so I\'m not sure if you can use it anywhere on the app lol.'
+    },
+    {
+        author: 'Anonymous at Dec 14, 2026',
+        question: 'Can you add a feature to that allows using Pendulum card frame but with 1 text box only?',
+        answer: 'Right now I can\'t, unfortunately. I\'ve tried to edit the frame to split them up, but the result looks too choppy to use.'
+    },
+    {
+        author: 'Anonymous at Dec 19, 2026',
+        question: 'Grant us the ability to import our own custom fonts to use them in our cards',
+        answer: 'Hi. While it is technically possible, each font used for the card name (I am assuming you want to customize card names, because the card itself uses 3-4 different fonts) has a lot of mini adjustments and measurements going on for them, so I can\'t make sure the card name will look right with your provided custom fonts.'
+    },
     {
         author: 'RedSupernovaDragon at Dec 03, 2026',
         question: 'Any progress on the card compression issue so far? It still does look a bit off to me when typing specific long card names.',
